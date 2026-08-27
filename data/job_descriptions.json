@@ -1,0 +1,321 @@
+[
+  {
+    "job_id": "J001",
+    "title": "Python Backend Developer",
+    "company": "TechNova Solutions",
+    "location": "Bengaluru, India",
+    "work_mode": "Hybrid",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "REST API",
+      "Docker",
+      "Git"
+    ],
+    "description": "Build and maintain Python backend services, REST APIs, database integrations, automated tests and containerized deployments."
+  },
+  {
+    "job_id": "J002",
+    "title": "Java Backend Developer",
+    "company": "Orbit Systems",
+    "location": "Pune, India",
+    "work_mode": "On-site",
+    "required_skills": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "Kafka",
+      "MySQL",
+      "AWS"
+    ],
+    "description": "Develop Java services with Spring Boot and microservices. Work with Kafka, MySQL, AWS and production observability."
+  },
+  {
+    "job_id": "J003",
+    "title": "Machine Learning Engineer",
+    "company": "DataForge AI",
+    "location": "Bengaluru, India",
+    "work_mode": "Hybrid",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "Statistics",
+      "FastAPI"
+    ],
+    "description": "Build, evaluate and deploy machine learning models. Use Python, Pandas, NumPy and Scikit-learn and expose models through APIs."
+  },
+  {
+    "job_id": "J004",
+    "title": "Data Analyst",
+    "company": "InsightWorks",
+    "location": "Gurugram, India",
+    "work_mode": "Hybrid",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Tableau",
+      "Power BI",
+      "Python",
+      "Statistics"
+    ],
+    "description": "Analyze business data using SQL and Excel, build dashboards in Tableau or Power BI, and communicate statistical insights."
+  },
+  {
+    "job_id": "J005",
+    "title": "Frontend Developer",
+    "company": "PixelCraft Studio",
+    "location": "Hyderabad, India",
+    "work_mode": "Hybrid",
+    "required_skills": [
+      "React",
+      "JavaScript",
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "Redux"
+    ],
+    "description": "Build responsive frontend applications with React, TypeScript, JavaScript, HTML and CSS. Integrate REST APIs and manage state."
+  },
+  {
+    "job_id": "J006",
+    "title": "DevOps Engineer",
+    "company": "CloudScale",
+    "location": "Mumbai, India",
+    "work_mode": "Hybrid",
+    "required_skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "Python",
+      "Terraform"
+    ],
+    "description": "Automate cloud infrastructure and deployment pipelines using AWS, Docker, Kubernetes, CI/CD, Python and Terraform."
+  },
+  {
+    "job_id": "J007",
+    "title": "NLP Engineer",
+    "company": "LinguaTech AI",
+    "location": "Bengaluru, India",
+    "work_mode": "Hybrid",
+    "required_skills": [
+      "Python",
+      "NLP",
+      "spaCy",
+      "NLTK",
+      "TF-IDF",
+      "Scikit-learn",
+      "Text Processing"
+    ],
+    "description": "Develop NLP pipelines for classification, similarity matching and information extraction using Python and traditional NLP tooling."
+  },
+  {
+    "job_id": "J008",
+    "title": "Full Stack Developer",
+    "company": "Nimbus Apps",
+    "location": "Noida, India",
+    "work_mode": "Hybrid",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "React",
+      "PostgreSQL",
+      "Docker",
+      "Git"
+    ],
+    "description": "Develop full-stack features across Python/FastAPI backend and React frontend, with PostgreSQL, Docker and Git."
+  },
+  {
+    "job_id": "J009",
+    "title": "Data Scientist",
+    "company": "QuantumMetrics",
+    "location": "Bengaluru, India",
+    "work_mode": "Hybrid",
+    "required_skills": [
+      "Python",
+      "Statistics",
+      "Machine Learning",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "A/B Testing"
+    ],
+    "description": "Develop predictive models and experiments using statistics, Python, Pandas, NumPy and Scikit-learn. A/B testing experience is valued."
+  },
+  {
+    "job_id": "J010",
+    "title": "Flutter Developer",
+    "company": "AppWave Labs",
+    "location": "Remote, India",
+    "work_mode": "Remote",
+    "required_skills": [
+      "Flutter",
+      "Dart",
+      "REST API",
+      "Firebase",
+      "UI/UX"
+    ],
+    "description": "Build cross-platform mobile applications in Flutter and Dart, integrate REST APIs and Firebase, and collaborate on user experience."
+  },
+  {
+    "job_id": "J011",
+    "title": "Data Engineer",
+    "company": "StreamData",
+    "location": "Chennai, India",
+    "work_mode": "Hybrid",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Spark",
+      "PySpark",
+      "Airflow",
+      "AWS"
+    ],
+    "description": "Build reliable data pipelines and transformations with Python, SQL, Spark, PySpark and Airflow on AWS."
+  },
+  {
+    "job_id": "J012",
+    "title": "Cloud Engineer",
+    "company": "SkyGrid",
+    "location": "Pune, India",
+    "work_mode": "Hybrid",
+    "required_skills": [
+      "AWS",
+      "Linux",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "CI/CD"
+    ],
+    "description": "Operate cloud infrastructure, automate deployments and troubleshoot Linux workloads using AWS, Docker, Kubernetes and Terraform."
+  },
+  {
+    "job_id": "J013",
+    "title": "Software Engineer",
+    "company": "CodeCraft",
+    "location": "Jaipur, India",
+    "work_mode": "On-site",
+    "required_skills": [
+      "Java",
+      "SQL",
+      "Git",
+      "Data Structures and Algorithms",
+      "REST API"
+    ],
+    "description": "Implement maintainable software features, solve algorithmic problems and work with SQL databases and REST APIs."
+  },
+  {
+    "job_id": "J014",
+    "title": "Python Developer",
+    "company": "ByteWorks",
+    "location": "Ahmedabad, India",
+    "work_mode": "Hybrid",
+    "required_skills": [
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "REST API",
+      "Git"
+    ],
+    "description": "Create web applications and backend services using Python and Django with PostgreSQL, REST APIs and Git."
+  },
+  {
+    "job_id": "J015",
+    "title": "Business Intelligence Analyst",
+    "company": "MarketLens",
+    "location": "Gurugram, India",
+    "work_mode": "Hybrid",
+    "required_skills": [
+      "SQL",
+      "Power BI",
+      "Excel",
+      "Data Visualization",
+      "Statistics"
+    ],
+    "description": "Create business dashboards and reports, query analytical datasets with SQL and turn metrics into actionable recommendations."
+  },
+  {
+    "job_id": "J016",
+    "title": "Computer Vision Engineer",
+    "company": "VisionStack",
+    "location": "Bengaluru, India",
+    "work_mode": "Hybrid",
+    "required_skills": [
+      "Python",
+      "Computer Vision",
+      "OpenCV",
+      "PyTorch",
+      "Deep Learning",
+      "NumPy"
+    ],
+    "description": "Develop computer vision models and image-processing pipelines using Python, OpenCV, PyTorch and deep learning."
+  },
+  {
+    "job_id": "J017",
+    "title": "ML Platform Engineer",
+    "company": "ModelOps",
+    "location": "Hyderabad, India",
+    "work_mode": "Hybrid",
+    "required_skills": [
+      "Python",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "FastAPI",
+      "CI/CD",
+      "Machine Learning"
+    ],
+    "description": "Build infrastructure for training and serving machine learning models with Python, containers, Kubernetes, cloud services and APIs."
+  },
+  {
+    "job_id": "J018",
+    "title": "NLP Data Scientist",
+    "company": "TextWorks",
+    "location": "Remote, India",
+    "work_mode": "Remote",
+    "required_skills": [
+      "Python",
+      "NLP",
+      "Pandas",
+      "Scikit-learn",
+      "Statistics",
+      "Text Processing"
+    ],
+    "description": "Experiment with NLP models, evaluate text datasets and build reproducible preprocessing and modeling workflows."
+  },
+  {
+    "job_id": "J019",
+    "title": "SQL Data Analyst",
+    "company": "FinSight",
+    "location": "Mumbai, India",
+    "work_mode": "On-site",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Python",
+      "Statistics",
+      "Data Visualization"
+    ],
+    "description": "Use SQL and Python to analyze financial datasets, automate reports and communicate trends through clear visualizations."
+  },
+  {
+    "job_id": "J020",
+    "title": "React Developer",
+    "company": "WebSphere",
+    "location": "Noida, India",
+    "work_mode": "Hybrid",
+    "required_skills": [
+      "React",
+      "JavaScript",
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "REST API"
+    ],
+    "description": "Develop accessible web interfaces using React and TypeScript, integrate backend APIs and write maintainable frontend code."
+  }
+]

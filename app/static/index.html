@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resume & Job Matcher</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:1050px;margin:0 auto;padding:32px;background:#f5f7fb;color:#172033}.card{background:#fff;border:1px solid #dfe4ee;border-radius:14px;padding:22px;margin:16px 0;box-shadow:0 4px 18px rgba(0,0,0,.05)}h1{margin-bottom:6px}textarea{width:100%;min-height:190px;padding:12px;border:1px solid #ccd3df;border-radius:8px;box-sizing:border-box}button{padding:11px 18px;border:0;border-radius:8px;cursor:pointer;font-weight:700}input{padding:10px} .job{border-top:1px solid #e5e8ee;padding:18px 0}.score{font-size:25px;font-weight:700}.pill{display:inline-block;padding:5px 8px;border-radius:999px;background:#eef2f7;margin:3px;font-size:12px}.missing{background:#fff0f0}.bar{height:8px;background:#e8ecf2;border-radius:8px;overflow:hidden}.fill{height:100%;background:#3d6dcc}.muted{color:#647086}.error{color:#a51d2d}
+</style></head>
+<body>
+<h1>Resume & Job Matcher</h1><p class="muted">Compare a resume with local job postings using explainable text similarity and skill coverage.</p>
+<div class="card"><h2>Paste resume text</h2><textarea id="resume" placeholder="Paste your resume text here..."></textarea><p>Top matches: <input id="topn" type="number" min="1" max="10" value="5"></p><button onclick="matchText()">Find matching jobs</button><span id="status" class="muted"></span></div>
+<div class="card"><h2>Upload PDF/TXT</h2><input id="file" type="file" accept=".pdf,.txt"><button onclick="matchFile()">Analyze resume</button></div>
+<div id="results"></div>
+<script>
+const $=id=>document.getElementById(id);
+async function matchText(){const resume=$('resume').value;if(resume.trim().length<20){$('status').textContent=' Please provide at least 20 characters.';return} await send('/match-resume-text',{resume_text:resume,top_n:+$('topn').value});}
+async function matchFile(){const f=$('file').files[0];if(!f){$('status').textContent=' Select a file first.';return}const fd=new FormData();fd.append('file',f);await send('/match-resume?top_n='+$('topn').value,fd,true)}
+async function send(url,body,file=false){$('results').innerHTML='<div class="card">Analyzing...</div>';try{const r=await fetch(url,{method:'POST',headers:file?{}:{'Content-Type':'application/json'},body:file?body:JSON.stringify(body)});const data=await r.json();if(!r.ok)throw new Error(data.detail||'Request failed');render(data)}catch(e){$('results').innerHTML='<div class="card error">'+e.message+'</div>'}}
+function render(data){let html='<div class="card"><h2>Extracted skills</h2>'+(data.extracted_skills||[]).map(s=>`<span class="pill">${s}</span>`).join('')+'</div>';for(const j of data.recommendations){html+=`<div class="card job"><div class="score">${j.match_percent}% match</div><h2>${j.title}</h2><p><b>${j.company}</b> · ${j.location} · ${j.work_mode}</p><p class="muted">Text similarity: ${j.text_similarity_percent}% · Skill coverage: ${j.skill_match_percent}%</p><div class="bar"><div class="fill" style="width:${j.match_percent}%"></div></div><h3>Matched skills</h3>${j.matched_skills.map(s=>`<span class="pill">${s}</span>`).join('')||'<span class="muted">None detected</span>'}<h3>Missing skills</h3>${j.missing_skills.map(s=>`<span class="pill missing">${s}</span>`).join('')||'<span class="muted">None detected</span>'}<p><b>Why:</b> ${j.recommendation}</p></div>`} $('results').innerHTML=html}
+</script></body></html>
